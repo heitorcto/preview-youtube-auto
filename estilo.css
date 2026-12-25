@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light dark;
+  --fundo: #fbfaf7;
+  --texto: #22252a;
+  --suave: #5c626b;
+  --link: #0b5cad;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #16181c;
+    --texto: #e8e6e1;
+    --suave: #a3a9b3;
+    --link: #7fb8f5;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 1.0625rem/1.65 system-ui, sans-serif;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.resumo {
+  margin-top: 0;
+  color: var(--suave);
+}
+
+a {
+  color: var(--link);
+}
